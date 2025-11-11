@@ -91,7 +91,7 @@
 
 ## Instance properties
 
-| Propertie |  |  |  |
+| Property |  |  |  |
 | --- | --- | --- | --- |
 | value | `string` | `readonly` | * `MIME`객체 고유 값 |
 | name | `string` | `readonly` | * `MIME`명 |
@@ -131,7 +131,7 @@
 
 ## Instance properties
 
-| Propertie |  |  |  |
+| Property |  |  |  |
 | --- | --- | --- | --- |
 | value | `string` | `readonly` | * `Type`객체 고유 값 |
 | name | `string` | `readonly` | * `Type`명 |
